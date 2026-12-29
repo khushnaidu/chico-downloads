@@ -2,11 +2,14 @@
 
 The files for [Chico](https://trychico.com), a companion on your desktop who looks after your coding agents. This repository holds the downloads only, not his code.
 
-**Get him from [trychico.com](https://trychico.com)**, or from [Releases](https://github.com/khushnaidu/chico-downloads/releases/latest) here.
+**Get him from [trychico.com](https://trychico.com)**, or here:
 
-He needs a Mac with Apple silicon, macOS 26 and [T3 Code](https://t3.codes). He is signed with an Apple Developer ID and checked by Apple.
+- **Mac:** [Chico 0.1.0](https://github.com/khushnaidu/chico-downloads/releases/tag/v0.1.0). Needs Apple silicon and macOS 26. Signed with an Apple Developer ID and checked by Apple.
+- **Windows and Linux, beta:** [Chico 0.1.0 beta](https://github.com/khushnaidu/chico-downloads/releases/tag/v0.1.0-beta.1). For 64-bit Intel and AMD computers. Not signed yet.
 
-To check a download, put `SHA256SUMS` in the same folder and run this in Terminal there. It says `OK` when the file arrived whole.
+He works through [T3 Code](https://t3.codes), which runs your coding agents. If you don't have it yet, he helps you get it.
+
+To check a download, put that release's `SHA256SUMS` in the same folder and run this there. It says `OK` when the file arrived whole.
 
 ```sh
 shasum -a 256 -c SHA256SUMS --ignore-missing

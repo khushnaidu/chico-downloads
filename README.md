@@ -14,3 +14,5 @@ To check a download, put that release's `SHA256SUMS` in the same folder and run 
 ```sh
 shasum -a 256 -c SHA256SUMS --ignore-missing
 ```
+
+Chico is an unofficial, independent project. It is not affiliated with, endorsed by, or maintained by T3 Tools, Inc. T3 Code is their product and their trademark.
